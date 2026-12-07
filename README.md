@@ -4,4 +4,4 @@ I build analytics and AI systems that a business can act on: data pipelines, mod
 
 Python · SQL · scikit-learn · FastAPI · Spark · Snowflake · AWS · Tableau
 
-[LinkedIn](https://www.linkedin.com/in/jay-weike-yu/)
+[jayyu.me](https://jayyu.me/) · [LinkedIn](https://www.linkedin.com/in/jay-weike-yu/)
